@@ -1,5 +1,7 @@
 <a href="https://github.com/sjh2212-web/nasapang-test/releases/latest/download/nasapang_test_0101.apk"><img src="card.png" width="440" alt="나사팡 게임 받기 (갤럭시·안드로이드용, 172MB)"></a>
 
+**새 판 2 (1월 1일):** 이미 깔았다면 지우지 말고 다시 받아 그 위에 설치하세요. 하던 기록이 그대로 남아요.
+
 1. 위의 노란 **게임 받기**를 눌러요.
 2. 다 받아지면 화면 위쪽 알림에서 **받은 파일**을 눌러요.
 3. "출처를 알 수 없는 앱" 안내가 뜨면 **설정**에서 **허용**을 켜고 뒤로 돌아와요.
